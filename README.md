@@ -84,7 +84,7 @@ Because `Exited` is 1 or 0, its **average is the churn rate**. This was used in 
 - **Overall churn is 20.4%** (2,037 of 10,000 customers).
 - **Germany has the highest churn at 32.4%**, about double France (16.2%) and Spain (16.7%).
 - **Female customers churn more than male customers** (25.1% against 16.5%).
-- **Churn peaks at ages 50 to 59 (56.1%)** and falls to 27.9% for customers aged 60 and over.
+- **Churn peaks at ages 50 to 59 (56.0%)** and falls to 27.9% for customers aged 60 and over.
 - **Customers with 2 products churn least (7.6%).** Customers with 1 product churn at 27.7%. Customers with 3 products churn at 82.7% and all 60 customers with 4 products churned, but these groups are small (326 customers combined), so those rates are less reliable.
 
 ## Limitations
